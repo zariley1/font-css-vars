@@ -1,0 +1,1 @@
+Extracts CSS custom property names from a CSV stream of font subset descriptors and prints plain text lines, supporting a -q flag to silence empty rows.
